@@ -1,0 +1,5 @@
+.env
+backend/bin/
+.DS_Store
+.idea/
+.vscode/
